@@ -18,11 +18,10 @@ function Contact() {
       </div>
 
       <div className="contact-info">
-        <h2>Let's <span>talk</span> for Something special</h2>
+        <h2>Let's talk for Something special</h2>
         <p>I seek to push the limits of creativity and innovation. Let's work together and create something amazing!</p>
         <div className="contact-details">
-          <p><FaEnvelope /> Youremail@gmail.com</p>
-          <p><FaPhone /> 1234567890</p>
+          <p><FaEnvelope /> abodutinfaruq65@gmail.com</p>
         </div>
       </div>
     </section>

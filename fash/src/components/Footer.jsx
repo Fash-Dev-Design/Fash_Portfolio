@@ -14,13 +14,10 @@ function Footer() {
       </ul>
 
       <div className="footer-socials">
-        <a href="#"><FaGithub /></a>
-        <a href="#"><FaLinkedin /></a>
-        <a href="#"><FaTwitter /></a>
-        <a href="#"><FaInstagram /></a>
+        <a href="https://github.com/Fash-Dev-Design"><FaGithub /></a>
       </div>
 
-      <p> &copy; 2019-2025 Personal. Made in Figma</p>
+      <p> &copy; Personal. Made in Figma</p>
     </footer>
   )
 }

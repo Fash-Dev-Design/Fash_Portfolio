@@ -11,10 +11,7 @@ function Hero() {
         <p>I am a passionate Frontend Developer who loves building clean and responsive web experiences. I enjoy turning designs into reality using HTML, CSS, JavaScript and React.</p>
 
         <div className="hero-socials">
-          <a href="#"><FaGithub /></a>
-          <a href="#"><FaLinkedin /></a>
-          <a href="#"><FaTwitter /></a>
-          <a href="#"><FaInstagram /></a>
+          <a href="https://github.com/Fash-Dev-Design"><FaGithub /></a>
         </div>
       </div>
 
